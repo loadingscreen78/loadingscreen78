@@ -1,31 +1,22 @@
-<ahref="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=loadingscreen78"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=loadingscreen78&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=loadingscreen78&mode=dark&v=2026-11-11" width="100%" alt="Jagannath's repositories as an aquarium" />
-</picture></a>
+<div align="center">
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=loadingscreen78"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=loadingscreen78&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-tank?username=loadingscreen78&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Jagannath's repositories as an aquarium" /></picture></a>
 
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=loadingscreen78&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=loadingscreen78&mode=dark&v=2026-11-11" width="100%" alt="About Jagannath: AI/ML Practitioner | Deep Learning Enthusiast | Engineering Student | Tech Explorer" />
-</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=loadingscreen78&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-about?username=loadingscreen78&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="About Jagannath: AI/ML Practitioner | Deep Learning Enthusiast | Engineering Student | Tech Explorer" /></picture>
 
-<a href="https://github.com/loadingscreen78/Disease-Prediction-based-on-Symptoms"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=loadingscreen78&i=0&r=Disease-Prediction-based-on-Symptoms&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=loadingscreen78&i=0&r=Disease-Prediction-based-on-Symptoms&mode=dark&v=2026-11-11" width="49%" alt="Disease-Prediction-based-on-Symptoms: " /></picture></a>
+<a href="https://github.com/loadingscreen78/Disease-Prediction-based-on-Symptoms"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=loadingscreen78&amp;i=0&amp;r=Disease-Prediction-based-on-Symptoms&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=loadingscreen78&amp;i=0&amp;r=Disease-Prediction-based-on-Symptoms&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Repository: Disease-Prediction-based-on-Symptoms" /></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=loadingscreen78&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=loadingscreen78&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Jupyter Notebook, Python, HTML, CSS, JavaScript" />
-</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=loadingscreen78&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-stack?username=loadingscreen78&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Languages: TypeScript, Jupyter Notebook, Python, HTML, CSS, JavaScript" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=loadingscreen78&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=loadingscreen78&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=loadingscreen78&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-log?username=loadingscreen78&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" /></picture>
 
 <a href="https://github.com/loadingscreen78">GitHub</a>
 
 <sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=loadingscreen78">GitSkins</a></sub>
-<div align="center">
+
+<br><br>
 
 <h3><code>jagannath@github ~ $ ./contributions.sh</code></h3>
 <img src="./assets/contrib-heatmap.svg" width="840" alt="Jagannath's contribution graph for the last 12 months" />
